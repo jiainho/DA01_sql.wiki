@@ -23,9 +23,8 @@ This is a repository to showcase skills, share projects and track my progress in
 
   - SAS - Machine Learning
     - [Retail Customer Behavior Analysis (Study Project)](https://drive.google.com/file/d/1ll9fpKqcXbKGV-rWkhDAFV7rZHL9kT_a/view)
-    - [Netflix user base Analysis (Study Project)](https://drive.google.com/drive/u/0/folders/1EraYo8K6NqkxSKOsn9hxGKIQNtlACovA)
-    - [Analysis of Salary (Study Project)](https://drive.google.com/drive/u/0/folders/1EraYo8K6NqkxSKOsn9hxGKIQNtlACovA)
-    - [Retail Customer Behavior Analysis (Study Project)](https://drive.google.com/file/d/1ll9fpKqcXbKGV-rWkhDAFV7rZHL9kT_a/view)
+    - [Netflix user base Analysis (Study Project)](https://drive.google.com/file/d/1rnhEBWeJ8lmafz2HJNm5ImjbXLQzvAeb/view?usp=sharing)
+    - [Analysis of Salary (Study Project)](https://drive.google.com/file/d/1vkchSorXbcIO7ZJ-kl0l8Yl5Rdn6rbhf/view?usp=sharing)
     - [Predicting Customer Subscription to Term Deposit using Neural Network](https://github.com/jiainho/DA01_sql/wiki/SAS_Projects)
  
  - Excel / Google Sheets
